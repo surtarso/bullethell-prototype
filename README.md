@@ -76,4 +76,4 @@ This game is released under the [MIT License](LICENSE), allowing you to modify a
 Prepare for an explosive and strategic adventure in **Bullet Hell Prototype**! Turn enemy bullets into power-ups, engage in heart-pounding battles, and dominate the skies. Download the game from [itch.io](https://surtarso.itch.io/bullet-hell-prototype) and experience the adrenaline rush for yourself!
 
 
-##### [Play me on a browser!](https://tarsogalvao.ddns.net/games/bullethell) (not optmized for browsers.)
+##### [Play me on a browser!](https://tarsogalvao.ddns.net/v1/games/bullethell) (not optmized for browsers.)
